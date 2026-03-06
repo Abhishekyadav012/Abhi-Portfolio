@@ -88,7 +88,7 @@ export default function AboutSection() {
 
                     <BlurReveal delay={0.2}>
                         <h3 className="text-3xl md:text-4xl lg:text-5xl font-bold font-sans leading-tight">
-                            Hi, I'm Ayushman. <br />
+                            Hi, I'm Abhishek. <br />
                             I have a love-hate relationship with <span className="text-neon-blue inline-block hover:scale-110 transition-transform cursor-crosshair">Stack Overflow</span>.
                         </h3>
                     </BlurReveal>

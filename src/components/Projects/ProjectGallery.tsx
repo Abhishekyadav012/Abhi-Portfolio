@@ -61,6 +61,13 @@ const projects = [
         description: "A pixel-perfect clone of the Apple website built with JavaScript. Recreating the iconic smooth scrolling and product presentations.",
         repoUrl: "https://github.com/Dedsecwatch-ally/my-apple-clone",
         color: "#00ccff"
+
+    },
+    {
+        title: "luxury furniture",
+        description: "Discover premium luxury furniture crafted with elegance, comfort, and timeless design to transform your home into a sophisticated living space.",
+        repoUrl:"https://github.com/Abhishekyadav012/luxury-furniture",
+        color: "#00ffcc"
     }
 ];
 
